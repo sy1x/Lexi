@@ -2,9 +2,9 @@
 
 # Lexi
 
-Lexi (from “Lexicon”) is [Lexi Lab](about_lexilab.md)'s experimental, deterministic, rule-based language engine. It maps supported English into explicit operations, uses recorded evidence, and explains or declines an answer without generative AI at runtime.
+Lexi (from “Lexicon”) is an experimental, deterministic, and rule-based language engine. It maps supported English into explicit operations, uses recorded evidence, and explains or declines an answer without generative AI at runtime.
 
-Latest development version is build version **DV15** or build number **260921-DV15**.
+The last development version is build version **DV15** or build number **260921-DV15**.
 
 ## Run locally
 
